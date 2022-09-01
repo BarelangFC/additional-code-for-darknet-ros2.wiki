@@ -14,7 +14,8 @@ On Terminal :
 git clone https://github.com/Ar-Ray-code/darknet_ros_fp16 --recursive ~/bfc-ros2/src/darknet_ros_fp16
 bfc-ros2/src/darknet_ros_fp16/darknet_ros/rm_darknet_CMakeLists.sh
 ```
-3. Copy to apropriate path on this repository
+3. Copy and replace all file/folder on this repository to :
+--> ~/bfc-ros2/src/darknet_ros_fp16/darknet_ros/darknet_ros
 4. Compile the workspace
 On Terminal :
 ```bash
@@ -27,4 +28,5 @@ source ~/bfc-ros2/install/setup.bash
 ros2 launch darknet_ros darknet_ros.launch.py
 ```
 
+from : https://github.com/Ar-Ray-code/darknet_ros_fp16
 
