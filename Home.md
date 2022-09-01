@@ -1,5 +1,5 @@
 ### Prerequisite
-1. Ubuntu 20.04 (jetpack 4.6 and above)
+1. Ubuntu 20.04
 2. ROS2 Foxy
 3. ROS2 USB_CAM node
 
